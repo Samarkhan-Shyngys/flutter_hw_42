@@ -1,0 +1,11 @@
+# Copy to `android/key.properties` and fill with your values.
+# Never commit the real file or the .jks keystore — both are in .gitignore.
+#
+# Generate keystore once:
+#   keytool -genkey -v -keystore ~/hw42-upload-key.jks \
+#       -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=upload
+storeFile=/absolute/path/to/hw42-upload-key.jks

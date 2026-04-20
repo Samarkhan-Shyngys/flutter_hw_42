@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">hw42 Notes</string>
+
+    <!-- Privacy rationale strings. Shown in the pre-permission dialog so the
+         user knows WHY we are asking. Must match the wording used in the
+         Play Console Data Safety form and the privacy policy. -->
+    <string name="permission_camera_rationale">We use the camera only when you attach a photo to a note. Photos stay on the device.</string>
+    <string name="permission_photos_rationale">We read images from your gallery only when you attach them to a note.</string>
+    <string name="permission_notifications_rationale">Notifications are used to remind you about pinned notes. You can turn them off in Settings.</string>
+</resources>

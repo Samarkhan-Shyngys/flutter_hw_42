@@ -1,0 +1,55 @@
+name: hw42
+description: "hw42 — release prep: signing, icons, splash, permissions, internal testing."
+publish_to: 'none'
+
+# version format: <versionName>+<versionCode>
+# versionName is shown to users; versionCode must strictly increase per upload.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/
+
+# -----------------------------------------------------------------------------
+# Launcher icons config — `dart run flutter_launcher_icons` to regenerate.
+# Produces android/app/src/main/res/mipmap-* and ios AppIcon.appiconset.
+# -----------------------------------------------------------------------------
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#0F766E"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+  remove_alpha_ios: true
+
+# -----------------------------------------------------------------------------
+# Splash screen config — `dart run flutter_native_splash:create` to regenerate.
+# Uses Android 12+ splash spec (icon + branding), falls back on older versions.
+# -----------------------------------------------------------------------------
+flutter_native_splash:
+  color: "#0F766E"
+  image: assets/icon/app_icon_foreground.png
+  android_12:
+    color: "#0F766E"
+    image: assets/icon/app_icon_foreground.png
+  fullscreen: false
+  android: true
+  ios: true
+  web: false

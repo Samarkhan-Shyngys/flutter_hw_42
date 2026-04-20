@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">hw42 Заметки</string>
+
+    <string name="permission_camera_rationale">Камера используется только когда вы добавляете фото к заметке. Фото остаются на устройстве.</string>
+    <string name="permission_photos_rationale">Мы читаем изображения из галереи только в момент прикрепления к заметке.</string>
+    <string name="permission_notifications_rationale">Уведомления нужны, чтобы напоминать о закреплённых заметках. Их можно отключить в настройках.</string>
+</resources>
